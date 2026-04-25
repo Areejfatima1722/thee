@@ -10,7 +10,7 @@ export default function Home() {
   };
 
   return (
-    <main className="bg-gradient-to-br from-purple-600 via-pink-500 to-blue-500 text-white">
+    <main className="bg-linear-to-br from-purple-600 via-pink-500 to-blue-500 text-white">
 
       {/* HEADER */}
       <header className="fixed top-0 w-full flex justify-between p-5 backdrop-blur-md bg-white/10 z-50">
@@ -45,7 +45,7 @@ export default function Home() {
         </motion.p>
 
         <motion.img
-          src="/img1.jpg"
+          src="/img.jpg"
           className="mt-10 w-64 rounded-2xl shadow-xl"
           initial={{ scale: 0 }}
           whileInView={{ scale: 1 }}
@@ -71,7 +71,7 @@ export default function Home() {
           <div className="grid grid-cols-3 gap-4 mt-6">
             {[1,2,3].map((i) => (
               <div key={i} className="bg-white/10 p-4 rounded-xl">
-                Skill {i}
+                web development, UI developer, next.js  {}
               </div>
             ))}
           </div>
@@ -100,7 +100,7 @@ export default function Home() {
             className="w-full mt-3 p-3 rounded-lg bg-white/20 placeholder-white/70 outline-none"
           />
 
-          <button className="mt-4 w-full py-3 bg-gradient-to-r from-pink-500 to-purple-500 rounded-lg hover:scale-105 transition">
+          <button className="mt-4 w-full py-3 bg-linear-to-r from-pink-500 to-purple-500 rounded-lg hover:scale-105 transition">
             Send 🚀
           </button>
         </motion.div>
